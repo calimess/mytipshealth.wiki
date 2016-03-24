@@ -6,7 +6,7 @@ While herbs do not need frequent pruning, it is best to prune them once in a whi
 
 One of the basic herb gardening tasks is water so a good watering can could be a useful tool, but it depends on the shape and size. Some have very narrow openings, which is good as you have more control over where the water goes. Herbs need less water and often suffer when over watered. Choose a watering can that has small holes that make water flow easier to control.
 
-Even though watering cans are a great way to water smaller herb gardens, they can be an impractical use of your time if you have a larger garden. One of our herb gardening tips for larger gardens is a watering system. You can set up a simple drip or hose system. These systems are relatively inexpensive and not especially difficult to set up. Depending on your climate, such systems may need replacements every couple years.
+Even though watering cans are a great way to water smaller herb gardens, they can be an impractical use of your time . One of our herb gardening tips for larger gardens is a watering system. You can set up a simple drip or hose system. These systems are relatively inexpensive and not especially difficult to set up. Depending on your climate, such systems may need replacements every couple years.
 
 Winter can exact a toll on your hoses, for unless you remove them in the fall and lay them down again in the spring, snow and cold will rot the hoses and plug them with earth. However, it takes less than an hour’s time to lay hose over a 20 ft x 30 ft garden- it is as simple as laying the hose out evenly over the garden and pegging it in place.
 
